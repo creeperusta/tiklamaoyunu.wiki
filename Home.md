@@ -1,0 +1,2 @@
+Welcome to the tiklamaoyunu wiki!
+Merhaba abi canım sıkıldı ve bunu turkce karakter kulanmamin sebebi anlaşılır olsun diye Neyse internetim yoktu oyuzden bende ogrendigim seylerden kısa  kolay bir oyun yaptim
